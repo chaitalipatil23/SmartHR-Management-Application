@@ -1,0 +1,26 @@
+
+# Logs
+logs/
+*.log
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Java / Maven
+*.class
+backend/target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+backend/src/main/resources/application.properties
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
